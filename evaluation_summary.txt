@@ -1,0 +1,19 @@
+Evaluation summary
+==================
+Rows: 280 (train 224, test 56), split with random_state=42 and stratify
+Features: hours_studied, attendance, practice_tests, sleep_hours, study_method
+Left out: final_score (it gives away the result)
+
+Test set results (same test set for all models)
+                     accuracy    f1
+model                              
+Dummy                   0.554  0.00
+Logistic Regression     0.750  0.72
+Random Forest           0.786  0.75
+
+Final model: Random Forest (picked by CV F1 on the training data)
+Confusion matrix of the final model: TN=26, FP=5, FN=7, TP=18
+Wrong predictions: 12 of 56
+
+Limits: synthetic data, small test set, no real-world checks.
+Do not use this to judge or penalize real students.
